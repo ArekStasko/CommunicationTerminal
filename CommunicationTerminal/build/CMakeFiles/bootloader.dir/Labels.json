@@ -1,0 +1,43 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/home/arekstasko/sources/repos/CommunicationTerminal/CommunicationTerminal/build/CMakeFiles/bootloader"
+		},
+		{
+			"file" : "/home/arekstasko/sources/repos/CommunicationTerminal/CommunicationTerminal/build/CMakeFiles/bootloader.rule"
+		},
+		{
+			"file" : "/home/arekstasko/sources/repos/CommunicationTerminal/CommunicationTerminal/build/CMakeFiles/bootloader-complete.rule"
+		},
+		{
+			"file" : "/home/arekstasko/sources/repos/CommunicationTerminal/CommunicationTerminal/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule"
+		},
+		{
+			"file" : "/home/arekstasko/sources/repos/CommunicationTerminal/CommunicationTerminal/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule"
+		},
+		{
+			"file" : "/home/arekstasko/sources/repos/CommunicationTerminal/CommunicationTerminal/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule"
+		},
+		{
+			"file" : "/home/arekstasko/sources/repos/CommunicationTerminal/CommunicationTerminal/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule"
+		},
+		{
+			"file" : "/home/arekstasko/sources/repos/CommunicationTerminal/CommunicationTerminal/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule"
+		},
+		{
+			"file" : "/home/arekstasko/sources/repos/CommunicationTerminal/CommunicationTerminal/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule"
+		},
+		{
+			"file" : "/home/arekstasko/sources/repos/CommunicationTerminal/CommunicationTerminal/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"bootloader"
+		],
+		"name" : "bootloader"
+	}
+}

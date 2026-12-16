@@ -1,0 +1,5 @@
+[0/1] Re-running CMake...
+-- Configuring incomplete, errors occurred!
+See also "/home/arekstasko/sources/repos/CommunicationTerminal/CommunicationTerminal/build/CMakeFiles/CMakeOutput.log".
+FAILED: build.ninja 
+/home/arekstasko/.espressif/tools/cmake/3.24.0/bin/cmake --regenerate-during-build -S/home/arekstasko/sources/repos/CommunicationTerminal/CommunicationTerminal -B/home/arekstasko/sources/repos/CommunicationTerminal/CommunicationTerminal/build
