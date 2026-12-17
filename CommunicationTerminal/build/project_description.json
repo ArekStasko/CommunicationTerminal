@@ -1,7 +1,7 @@
 {
     "version":            "1.1",
     "project_name":       "CommunicationTerminal",
-    "project_version":    "558f769-dirty",
+    "project_version":    "8eefdfa-dirty",
     "project_path":       "/home/arekstasko/sources/repos/CommunicationTerminal/CommunicationTerminal",
     "idf_path":           "/home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1",
     "build_dir":          "/home/arekstasko/sources/repos/CommunicationTerminal/CommunicationTerminal/build",

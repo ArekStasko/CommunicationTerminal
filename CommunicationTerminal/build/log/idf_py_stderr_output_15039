@@ -1,0 +1,57 @@
+[0;33m--- esp-idf-monitor 1.5.0 on /dev/ttyACM0 115200[0m
+[0;33m--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H[0m
+[0;33m--- 0x42007cac: s_test_psram at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_psram/esp_psram.c:466 (discriminator 1)
+[0m
+[0;33m--- 0x4037548c: call_start_cpu1 at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/port/cpu_start.c:190
+[0m
+[0;33m--- 0x420018ac: __esp_system_init_fn_init_efuse_check at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/efuse/src/esp_efuse_startup.c:31
+[0m
+[0;33m--- 0x420019f0: __esp_system_init_fn_init_show_cpu_freq at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/startup_funcs.c:58
+[0m
+[0;33m--- 0x420017dc: __esp_system_init_fn_init_show_app_info at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_app_format/esp_app_desc.c:104
+[0m
+[0;33m--- 0x420018c0: __esp_system_init_fn_init_efuse_show_app_info at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/efuse/src/esp_efuse_startup.c:41
+[0m
+[0;33m--- 0x42003560: __esp_system_init_fn_init_heap at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/heap/heap_caps_init.c:25
+[0m
+[0;33m--- 0x40374000: _WindowOverflow4 at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/xtensa/xtensa_vectors.S:2027
+[0m
+[0;33m--- 0x42006b6c: __esp_system_init_fn_esp_timer_init_nonos at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_timer/src/esp_timer_init.c:28
+[0m
+[0;33m--- 0x42006690: __esp_system_init_fn_init_newlib at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/newlib/newlib_init.c:162
+[0m
+[0;33m--- 0x4200813c: __esp_system_init_fn_init_psram at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_psram/esp_psram.c:94
+[0m
+[0;33m--- 0x42001a3c: __esp_system_init_fn_init_brownout at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/startup_funcs.c:67
+[0m
+[0;33m--- 0x42001a48: __esp_system_init_fn_init_newlib_time at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/startup_funcs.c:81
+[0m
+[0;33m--- 0x420070a8: __esp_system_init_fn_init_vfs_usj at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_driver_usb_serial_jtag/src/usb_serial_jtag_vfs.c:397
+[0m
+[0;33m--- 0x4200723c: __esp_system_init_fn_init_vfs_console at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_vfs_console/vfs_console.c:222
+[0m
+[0;33m--- 0x420066f8: __esp_system_init_fn_init_newlib_stdio at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/newlib/newlib_init.c:207
+[0m
+[0;33m--- 0x42006a84: __esp_system_init_fn_init_pthread at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/pthread/pthread.c:76
+[0m
+[0;33m--- 0x42001a54: __esp_system_init_fn_init_flash at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/startup_funcs.c:88
+[0m
+[0;33m--- 0x4200195c: __esp_system_init_fn_init_efuse at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/efuse/src/esp_efuse_startup.c:137
+[0m
+[0;33m--- 0x4200f490: _GLOBAL__sub_I__ZN17__eh_globals_init7_S_initE at /builds/idf/crosstool-NG/.build/xtensa-esp-elf/src/gcc/libstdc++-v3/libsupc++/eh_globals.cc:162
+[0m
+[0;33m--- 0x4037b834: enable_timer_group0_for_calibration at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_hw_support/port/esp32s3/rtc_time.c:199
+[0m
+[0;33m--- 0x42002dc4: esp_ipc_init at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/esp_ipc.c:113
+[0m
+[0;33m--- 0x42001fec: esp_reset_reason_init at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/port/soc/esp32s3/reset_reason.c:63
+[0m
+[0;33m--- 0x420046f0: __esp_system_init_fn_esp_sleep_startup_init at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_hw_support/sleep_gpio.c:185
+[0m
+[0;33m--- 0x42001a7c: __esp_system_init_fn_init_apb_dma at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/startup_funcs.c:125
+[0m
+[0;33m--- 0x42006c98: __esp_system_init_fn_usb_serial_jtag_conn_status_init at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_driver_usb_serial_jtag/src/usb_serial_jtag_connection_monitor.c:75
+[0m
+[0;33m--- 0x42001a88: __esp_system_init_fn_init_disable_rtc_wdt at /home/arekstasko/sources/Espressif-IDE/esp-idf-v5.3.1/components/esp_system/startup_funcs.c:143
+[0m
+[0m
